@@ -1,0 +1,139 @@
+{
+ "protocol": "recreated_verified",
+ "family": "max_min_distance_ratio",
+ "direction": "minimize",
+ "contract": "construct() -> array of shape (n, d): n distinct points; score is (max pairwise distance / min pairwise distance)^2",
+ "parameters": {
+  "n": 14,
+  "d": 3,
+  "published": 4.1658497672256525
+ },
+ "requires": [
+  "py:numpy"
+ ],
+ "timeout": 120,
+ "notes": [
+  "Verification reimplemented from the AlphaEvolve mathematical_results notebook; the published construction agrees with its recorded value within the task's numerical tolerances (see tests/test_suite.py and reference validation records).",
+  "The local objective is the SQUARED maximum/minimum pairwise-distance ratio, minimized for the explicit (n,d) parameters. The official notebook uses this squared convention; some merged sources maximize its reciprocal or report normalized fitness. Such scores require conversion and do not establish identical search protocols.",
+  "AdaEvolve exact-instance attribution remains unresolved: the paper MinMax table has an ambiguous N=3 entry and a reciprocal-style score, while its pinned public tasks/min_max_dist evaluator explicitly enforces 16 points in 2 dimensions. Its merged citation establishes a related distance-ratio task only, not verified 14-point/3D experiment equivalence."
+ ],
+ "protocol_description": "Locally implemented evaluator with recorded reference checks; consult the task-specific tests and evidence for their exact scope. This label alone does not establish reproduction of the paper's full experiment.",
+ "id": "alphaevolve-maximum-to-minimum-distance-ratio-n-14-d-3",
+ "name": "Maximum-to-minimum distance ratio n=14 d=3",
+ "paper_ids": [
+  "alphaevolve",
+  "adaevolve",
+  "codeevolve",
+  "coral",
+  "evox"
+ ],
+ "description": "Place 14 distinct points in three-dimensional Euclidean space to minimize the squared ratio of maximum to minimum pairwise distance.",
+ "benchmark": "Maximum-to-minimum distance ratio",
+ "paper_metric": "(maximum pairwise distance / minimum pairwise distance)^2",
+ "paper_direction": "minimize",
+ "sources": [
+  {
+   "url": "https://arxiv.org/pdf/2506.13131",
+   "type": "paper",
+   "locator": "Appendix B.8"
+  },
+  {
+   "url": "https://github.com/google-deepmind/alphaevolve_results/tree/4226acbf237ff9ad10ba7673a2af127a2d8a5971",
+   "type": "repository",
+   "locator": "mathematical_results.ipynb"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2602.20133",
+   "type": "paper",
+   "locator": "Math results and task-definition appendix"
+  },
+  {
+   "url": "https://github.com/skydiscover-ai/skydiscover/tree/0d932b690670a7e544388ad362e9876c8bd256a0",
+   "type": "repository",
+   "locator": "benchmarks/math/minimizing_max_min_dist/3"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2510.14150",
+   "type": "paper",
+   "locator": "Appendix A.1"
+  },
+  {
+   "url": "https://github.com/inter-co/science-codeevolve/tree/c077959e1ab24b060aaa6d4c563bca2e9cbe8617",
+   "type": "repository",
+   "locator": "problems/alphaevolve_math_problems/minimizing_max_min_dist/3/input"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2604.01658",
+   "type": "paper",
+   "locator": "Section 4.1, Table 1"
+  },
+  {
+   "url": "https://github.com/Human-Agent-Society/CORAL/tree/0123dfb939b35228cf2c1fde224cd0561e727408",
+   "type": "repository",
+   "locator": "examples/math/minimizing_max_min_dist_3d"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2602.23413",
+   "type": "paper",
+   "locator": "Math results and task-definition appendix"
+  }
+ ],
+ "limitations": [
+  "Paper reports over 50 mathematical problems but explicitly details 13 families in Appendix B. Unpublished full task inventory and internal Google assets prevent a complete runnable reproduction.",
+  "Official result notebook provides mathematical constructions and verification, but no AlphaEvolve search implementation. It publishes a subset of all evaluated problems; the full >50 mathematical problem inventory is not disclosed.",
+  "Execution interface inspected in pinned source. Full paper experiments have not been reproduced here.",
+  "The local objective is the SQUARED maximum/minimum pairwise-distance ratio, minimized for the explicit (n,d) parameters. The official notebook uses this squared convention; some merged sources maximize its reciprocal or report normalized fitness. Such scores require conversion and do not establish identical search protocols.",
+  "AdaEvolve exact-instance attribution remains unresolved: the paper MinMax table has an ambiguous N=3 entry and a reciprocal-style score, while its pinned public tasks/min_max_dist evaluator explicitly enforces 16 points in 2 dimensions. Its merged citation establishes a related distance-ratio task only, not verified 14-point/3D experiment equivalence."
+ ],
+ "evaluator": "evaluator.py",
+ "initial_program": "initial_program.py",
+ "papers": [
+  {
+   "id": "alphaevolve",
+   "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+   "url": "https://arxiv.org/pdf/2506.13131"
+  },
+  {
+   "id": "adaevolve",
+   "title": "AdaEvolve: Adaptive LLM Driven Zeroth-Order Optimization",
+   "url": "https://arxiv.org/pdf/2602.20133"
+  },
+  {
+   "id": "codeevolve",
+   "title": "CodeEvolve: an open source evolutionary coding agent for algorithmic discovery and optimization",
+   "url": "https://arxiv.org/pdf/2510.14150"
+  },
+  {
+   "id": "coral",
+   "title": "CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery",
+   "url": "https://arxiv.org/pdf/2604.01658"
+  },
+  {
+   "id": "evox",
+   "title": "EvoX: Meta-Evolution for Automated Discovery",
+   "url": "https://arxiv.org/pdf/2602.23413"
+  }
+ ],
+ "labels": {
+  "scientific_contribution": "open_problem",
+  "science_tier": 1,
+  "artifact": "construction",
+  "domain": "mathematics",
+  "area": "mathematics",
+  "data": "none",
+  "verification": "exact",
+  "reference": "published_value",
+  "resources": [
+   "cpu"
+  ],
+  "cost": "fast",
+  "important_to_science": false
+ },
+ "science_relevance": {
+  "definition": "A task is important to science when it addresses a substantive scientific or real-world problem, and a cited research paper's main objective is to solve that problem or advance understanding of it. The evidence must explain why the problem matters and how the local task represents it. Using a task to evaluate an agent, framework, or general-purpose model, or citing only a benchmark, dataset, or tool, does not establish scientific importance.",
+  "criterion": "primary_research_goal",
+  "status": "unreviewed",
+  "papers": [],
+  "reason": "No qualifying paper whose main objective is this underlying scientific or real-world problem has been established in the evidence registry. A task's use in an agent/framework evaluation is insufficient. This label describes the available evidence, not proof that the task has no scientific value."
+ }
+}

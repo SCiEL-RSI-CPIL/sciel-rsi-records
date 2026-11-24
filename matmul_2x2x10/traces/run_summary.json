@@ -1,0 +1,71 @@
+{
+ "task": "artask/alphaevolve_matrix_multiplication_2_2_10",
+ "suite_id": "alphaevolve-matrix-multiplication-2-2-10",
+ "budget": 400,
+ "seed": 0,
+ "direction": "minimize",
+ "seed_value": 40.0,
+ "task_dir": "<root>/rsi/sciel_tasks/artask/alphaevolve_matrix_multiplication_2_2_10",
+ "model": "qwen3.8-27b",
+ "run_root": "<root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_10-b400-s0",
+ "trace_dir": "<root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_10-b400-s0/runs/alphaevolve_matrix_multiplication_2_2_10-b400-s0",
+ "events_file": "<root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_10-b400-s0/runs/alphaevolve_matrix_multiplication_2_2_10-b400-s0/sciel_events.jsonl",
+ "llm_calls_dir": "<root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_10-b400-s0/runs/alphaevolve_matrix_multiplication_2_2_10-b400-s0/artifacts/llm_calls",
+ "checkpoint": "<root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_10-b400-s0/runs/alphaevolve_matrix_multiplication_2_2_10-b400-s0/checkpoint.json",
+ "started": "2026-11-01T09:43:18.569466+00:00",
+ "last_event": "2026-11-02T12:49:12.272080+00:00",
+ "finished": true,
+ "end_reason": "budget",
+ "wall_hours": 27.1,
+ "B_evals": 400,
+ "iterations": 723,
+ "failed_or_zero": 323,
+ "operators": {
+  "None": 323,
+  "full_rewrite": 169,
+  "cross": 64,
+  "diff": 156,
+  "idea": 3,
+  "error_repair": 7,
+  "fix": 1
+ },
+ "published": 35.0,
+ "best_score": 1.1428571428571428,
+ "best_value": 35.0,
+ "milestones": [
+  {
+   "score": 1.0,
+   "value": 40.0,
+   "B_evals": 1,
+   "iteration_no": 8,
+   "timestamp": "2026-11-01T10:13:25.277846+00:00",
+   "hours": 0.5,
+   "op_used": "full_rewrite",
+   "mode": "base",
+   "island": 2,
+   "child_id": "p4",
+   "parent_id": "p3"
+  },
+  {
+   "score": 1.1428571428571428,
+   "value": 35.0,
+   "B_evals": 2,
+   "iteration_no": 10,
+   "timestamp": "2026-11-01T10:23:43.374139+00:00",
+   "hours": 0.67,
+   "op_used": "full_rewrite",
+   "mode": "base",
+   "island": 0,
+   "child_id": "p5",
+   "parent_id": "p1"
+  }
+ ],
+ "llm_calls": 967,
+ "prompt_tokens": 4475709,
+ "completion_tokens": 5206543,
+ "finish_reasons": {
+  "stop": 949,
+  "length": 18
+ },
+ "summarized_at": "2026-11-02T12:53:33+00:00"
+}

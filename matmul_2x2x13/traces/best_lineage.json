@@ -1,0 +1,29 @@
+{
+ "best_path": [
+  {
+   "program": "p3",
+   "score": 1.0,
+   "origin": "seed"
+  },
+  {
+   "program": "p97",
+   "score": 1.0,
+   "origin": "gen"
+  },
+  {
+   "program": "p141",
+   "score": 1.0,
+   "origin": "gen"
+  },
+  {
+   "program": "p162",
+   "score": 1.0,
+   "origin": "gen"
+  },
+  {
+   "program": "p229",
+   "score": 1.1304347826086956,
+   "origin": "gen"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+num_islands: 3
+pop_cap: 50
+archive_size: 20
+grid_bins: 10
+inflight_cap: 4
+dup_cap: 4
+backstop_k: 10
+schedule_policy: sh
+milestone_fracs:
+- 0.5
+- 0.75
+op_temperature: 0.5
+op_floor: 0.05
+op_window: 20
+selection_floor: 0.001
+tau_floor: 0.001
+reward_w_pop: 1.0
+reward_w_isl: 1.0
+base_temp: 0.7
+confirm_records: false
+checkpoint_on_milestone: true
+embed_grid: false
+candidate_novelty:
+  enabled: true
+swm:
+  embedding_api_base: null
+  embedding_model: hashed-tokens
+parallel_search:
+  enabled: true
+  workers: 4
+  host_evaluator_slots: 4
+  capacity_dir: <root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_10-b400-s0/capacity
+task: artask/alphaevolve_matrix_multiplication_2_2_10
+budget: 400
+random_seed: 0
+embed_axis_path: null
+llm:
+  models:
+  - qwen3.8-27b
+  weights:
+  - 1.0
+  api_base: http://127.0.0.1:8005/v1
+  api_key_env: VLLM_API_KEY
+  max_tokens: 16000
+  timeout: 1800
+  max_retries: 1
+  temperature: 0.7

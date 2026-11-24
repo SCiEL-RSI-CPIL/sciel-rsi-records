@@ -1,0 +1,13 @@
+Licensing of this release
+=========================
+
+1. Solutions (best_program.py, construction.json), search traces (traces/*), verification
+   records and all README / why-SOTA write-ups in this release:
+
+   Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/legalcode
+
+2. Evaluators, seed programs and task metadata under */problem/ and _evaluator_lib/ are taken
+   from the autoresearch-tasks suite and remain under its MIT licence; see
+   _evaluator_lib/LICENSE-autoresearch-tasks and _evaluator_lib/NOTICE-autoresearch-tasks.md
+   for upstream attributions. Problems originate from the papers cited in each pack.

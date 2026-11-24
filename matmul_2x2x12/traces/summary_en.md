@@ -1,0 +1,19 @@
+### Search overview
+The search ran for 769 iterations, taking approximately 32.34 hours. The initial phase (first 0.32 hours) focused on exploration. The 1st evaluation attempted a Strassen-based block decomposition but failed verification due to manual derivation errors, causing a fallback to the seed program. The score remained at 1.0000 (raw value 48.0). The search then entered a stagnation period, where 369 evaluations scored 0 due to invalidity, exceptions, or timeouts. At 1.42 hours (the 13th valid evaluation node), the `full_rewrite` operator successfully implemented an algorithmic restructuring, boosting the score to 1.1429 (raw value 42.0). No new best score was recorded until the end of the run, with the search stagnating at 42.0.
+
+### Key improvements
+**Node 1 (0.32h, score=1.0):** The program attempted to decompose 2x2x12 multiplication into 6 2x2x2 blocks, each using a rank-7 Strassen decomposition. However, logical errors in the hardcoded Strassen coefficient matrices caused the internal `_check` verification to fail. Lacking an automatic repair mechanism, the program returned the textbook (Schoolbook) rank-48 decomposition, yielding no improvement.
+
+**Node 2 (1.42h, score=1.1429):** This node successfully corrected the Strassen decomposition implementation. The core changes were:
+1. **Algorithm structure**: Explicitly divided the 12 columns into 6 pairs, applying the Strassen algorithm independently to each pair.
+2. **Coefficient correction**: Correctly defined the non-zero element positions and signs for the 7 intermediate products $M_1$ through $M_7$ in the $U, V, W$ matrices. For example, $M_1=(A_{00}+A_{11})(B_{00}+B_{11})$ corresponds to $A_{00}, A_{11}$ being 1 in $U$, the corresponding columns being 1 in $V$, and the corresponding output term being 1 in $W$.
+3. **Reason for improvement**: By leveraging the Strassen algorithm to reduce the rank of each 2x2x2 subproblem from 8 to 7, the total rank decreased from $6 \times 8 = 48$ to $6 \times 7 = 42$, resulting in the score increase.
+
+### Final method
+The best program employs a **block Strassen algorithm**. It treats $2 \times 12$ matrix multiplication as 6 independent $2 \times 2$ matrix multiplication problems. For each column pair, the program constructs a rank-7 tensor decomposition, using Strassen's 7 intermediate products instead of the traditional 8 multiplications. Finally, the $U, V, W$ matrices are formed by concatenating these 6 rank-7 decomposition blocks, resulting in a total rank of 42. This method strictly satisfies integer/half-integer entry constraints and ensures decomposition accuracy through precise coefficient mapping.
+
+### Issues and observations
+1. **High failure rate**: 369 evaluations scored 0, accounting for nearly 92%. This indicates that large models are prone to syntax errors, dimension mismatches, or logical verification failures when generating complex tensor decomposition code, and the `error_repair` operator (used only 7 times) failed to effectively reduce the failure rate.
+2. **Signs of stagnation**: After reaching 42.0, the search failed to break through further. Theoretically, for $2 \times 2 \times 12$ multiplication, better decompositions may exist (e.g., utilizing the factor structure of 12 for more global optimization), but the search space may have been too narrow, or the LLM lacked the ability to discover deeper algebraic structures.
+3. **Overfitting risk**: The current solution relies entirely on the known structure of the Strassen algorithm. If the evaluator allowed non-integer or more complex linear combinations, solutions with a rank lower than 42 might exist, but the current search did not explore them.
+4. **Gap with reference value**: The Published value is 42.0, matching the best value found. This indicates that the search identified the known optimal solution for this task (or at least the optimal solution recognized by the evaluator), with no further gap.

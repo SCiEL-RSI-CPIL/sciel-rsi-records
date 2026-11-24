@@ -1,0 +1,14 @@
+{
+ "best_path": [
+  {
+   "program": "p16",
+   "score": null,
+   "origin": "unknown"
+  },
+  {
+   "program": "p26",
+   "score": 1.1428571428571428,
+   "origin": "gen"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "best_path": [
+  {
+   "program": "p45",
+   "score": 1.3846153846153841,
+   "origin": "portfolio"
+  },
+  {
+   "program": "p57",
+   "score": 1.3846153846153837,
+   "origin": "gen"
+  },
+  {
+   "program": "p66",
+   "score": 1.3846153846153837,
+   "origin": "gen"
+  },
+  {
+   "program": "p75",
+   "score": 0.9612224595060678,
+   "origin": "gen"
+  },
+  {
+   "program": "p81",
+   "score": 1.1249999999999998,
+   "origin": "gen"
+  },
+  {
+   "program": "p151",
+   "score": 1.3911678776013352,
+   "origin": "gen"
+  },
+  {
+   "program": "p169",
+   "score": 1.3923838200632508,
+   "origin": "gen"
+  },
+  {
+   "program": "p174",
+   "score": 1.0,
+   "origin": "gen"
+  },
+  {
+   "program": "p249",
+   "score": 1.3964463994511673,
+   "origin": "gen"
+  },
+  {
+   "program": "p343",
+   "score": 1.3965147192152867,
+   "origin": "gen"
+  }
+ ]
+}

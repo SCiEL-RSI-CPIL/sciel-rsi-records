@@ -1,0 +1,19 @@
+{
+ "best_path": [
+  {
+   "program": "p48",
+   "score": 1.0,
+   "origin": "copy"
+  },
+  {
+   "program": "p52",
+   "score": 1.0,
+   "origin": "gen"
+  },
+  {
+   "program": "p54",
+   "score": 1.1428571428571428,
+   "origin": "gen"
+  }
+ ]
+}

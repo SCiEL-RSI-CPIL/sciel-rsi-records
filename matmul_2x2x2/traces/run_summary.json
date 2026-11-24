@@ -1,0 +1,56 @@
+{
+ "task": "artask/alphaevolve_matrix_multiplication_2_2_2",
+ "suite_id": "alphaevolve-matrix-multiplication-2-2-2",
+ "budget": 400,
+ "seed": 0,
+ "direction": "minimize",
+ "seed_value": 8.0,
+ "task_dir": "<root>/rsi/sciel_tasks/artask/alphaevolve_matrix_multiplication_2_2_2",
+ "model": "qwen3.8-27b",
+ "run_root": "<root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_2-b400-s0",
+ "trace_dir": "<root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_2-b400-s0/runs/alphaevolve_matrix_multiplication_2_2_2-b400-s0",
+ "events_file": "<root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_2-b400-s0/runs/alphaevolve_matrix_multiplication_2_2_2-b400-s0/sciel_events.jsonl",
+ "llm_calls_dir": "<root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_2-b400-s0/runs/alphaevolve_matrix_multiplication_2_2_2-b400-s0/artifacts/llm_calls",
+ "checkpoint": "<root>/rsi/runs/alphaevolve_matrix_multiplication_2_2_2-b400-s0/runs/alphaevolve_matrix_multiplication_2_2_2-b400-s0/checkpoint.json",
+ "started": "2026-11-01T09:45:15.671148+00:00",
+ "last_event": "2026-11-02T03:29:56.958313+00:00",
+ "finished": true,
+ "end_reason": "budget",
+ "wall_hours": 17.74,
+ "B_evals": 400,
+ "iterations": 620,
+ "failed_or_zero": 220,
+ "operators": {
+  "diff": 152,
+  "None": 220,
+  "full_rewrite": 157,
+  "cross": 85,
+  "fix": 1,
+  "error_repair": 5
+ },
+ "published": 7.0,
+ "best_score": 1.1428571428571428,
+ "best_value": 7.0,
+ "milestones": [
+  {
+   "score": 1.1428571428571428,
+   "value": 7.0,
+   "B_evals": 1,
+   "iteration_no": 1,
+   "timestamp": "2026-11-01T09:59:58.848779+00:00",
+   "hours": 0.25,
+   "op_used": "diff",
+   "mode": "exploit",
+   "island": 0,
+   "child_id": "p6",
+   "parent_id": "p1"
+  }
+ ],
+ "llm_calls": 832,
+ "prompt_tokens": 3556941,
+ "completion_tokens": 3233032,
+ "finish_reasons": {
+  "stop": 832
+ },
+ "summarized_at": "2026-11-02T03:35:01+00:00"
+}

@@ -1,0 +1,19 @@
+slug,title,ours,best_reported,status,verified,run
+max_min_distance_ratio_n14_d3,"Max/min distance ratio, 14 points in 3D",4.165783532513954,4.165783989,matches_sota_numerically_below,exact_reproduction,alphaevolve_maximum_to_minimum_distance_ratio_n_14_d_3-b400-s0
+max_min_distance_ratio_n16_d2,"Max/min distance ratio, 16 points in 2D",12.889230419364536,12.889230201,matches_sota,exact_reproduction,alphaevolve_maximum_to_minimum_distance_ratio-b400-s0
+second_autocorrelation_50_steps,"Second autocorrelation inequality (C2 lower bound), 50-step function",0.9041110557519436,0.8962799441554086,beats_alphaevolve_v1_same_resolution,exact_reproduction,alphaevolve_second_autocorrelation_inequality_pf-ws-b100-s0
+matmul_2x2x2,"Tensor rank of <2,2,2> matrix multiplication",7,7,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_2-b400-s0
+matmul_2x2x3,"Tensor rank of <2,2,3> matrix multiplication",11,11,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_3-b400-s0
+matmul_2x2x4,"Tensor rank of <2,2,4> matrix multiplication",14,14,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_4-b400-s0
+matmul_2x2x5,"Tensor rank of <2,2,5> matrix multiplication",18,18,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_5-b400-s0
+matmul_2x2x6,"Tensor rank of <2,2,6> matrix multiplication",21,21,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_6-b400-s0
+matmul_2x2x7,"Tensor rank of <2,2,7> matrix multiplication",25,25,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_7-b400-s0
+matmul_2x2x8,"Tensor rank of <2,2,8> matrix multiplication",28,28,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_8-b400-s0
+matmul_2x2x9,"Tensor rank of <2,2,9> matrix multiplication",32,32,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_9-b400-s0
+matmul_2x2x10,"Tensor rank of <2,2,10> matrix multiplication",35,35,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_10-b400-s0
+matmul_2x2x11,"Tensor rank of <2,2,11> matrix multiplication",39,39,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_11-b400-s0
+matmul_2x2x12,"Tensor rank of <2,2,12> matrix multiplication",42,42,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_12-b400-s0
+matmul_2x2x13,"Tensor rank of <2,2,13> matrix multiplication",46,46,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_13-b400-s0
+matmul_2x2x14,"Tensor rank of <2,2,14> matrix multiplication",49,49,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_14-b400-s0
+matmul_2x2x15,"Tensor rank of <2,2,15> matrix multiplication",53,53,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_15-b400-s0
+matmul_2x2x16,"Tensor rank of <2,2,16> matrix multiplication",56,56,matches_sota,exact_reproduction,alphaevolve_matrix_multiplication_2_2_16-b400-s0

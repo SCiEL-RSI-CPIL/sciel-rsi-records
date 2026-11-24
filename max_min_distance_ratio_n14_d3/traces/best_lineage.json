@@ -1,0 +1,24 @@
+{
+ "best_path": [
+  {
+   "program": "p4",
+   "score": 1.5000000000000002,
+   "origin": "portfolio"
+  },
+  {
+   "program": "p7",
+   "score": 2.0422037261184904,
+   "origin": "gen"
+  },
+  {
+   "program": "p10",
+   "score": 2.044497637308798,
+   "origin": "gen"
+  },
+  {
+   "program": "p200",
+   "score": 2.160457913800602,
+   "origin": "gen"
+  }
+ ]
+}
