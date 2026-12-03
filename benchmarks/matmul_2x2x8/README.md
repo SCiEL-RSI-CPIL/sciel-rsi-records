@@ -28,7 +28,7 @@ Deterministic program; re-run reproduces the decomposition exactly and the origi
 
 ## How it was found
 
-- Search: SCiEL evolutionary program search, model `qwen3.8-27b` (thinking off), budget 400 evaluations, seed 0; run `alphaevolve_matrix_multiplication_2_2_8-b400-s0`.
+- Search: SCiEL (recursive self-improvement through cultural transmission), model `qwen3.8-27b` (thinking off), budget 400 evaluations, seed 0; run `alphaevolve_matrix_multiplication_2_2_8-b400-s0`.
 - Wall time 24.62 h; 690 iterations; 933 LLM calls.
 - The winning candidate came from operator `full_rewrite`; its prompt and response are in `solution/winning_llm_call.json`.
 - Full trace: `traces/sciel_events.jsonl.gz` (every iteration: prompt, response, score), `traces/llm_calls.jsonl.gz` (every LLM call in time order: role, prompt, response), `traces/best_lineage.json` (ancestry of the best program), `traces/summary_en.md` (narrative summary).

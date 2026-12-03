@@ -30,7 +30,7 @@ Re-run on a dedicated compute node (Intel Xeon w7-2495X, numpy 2.5.4, scipy 1.18
 
 ## How it was found
 
-- Search: SCiEL evolutionary program search, model `qwen3.8-27b` (thinking off), budget 400 evaluations, seed 0; run `alphaevolve_maximum_to_minimum_distance_ratio_n_14_d_3-b400-s0`.
+- Search: SCiEL (recursive self-improvement through cultural transmission), model `qwen3.8-27b` (thinking off), budget 400 evaluations, seed 0; run `alphaevolve_maximum_to_minimum_distance_ratio_n_14_d_3-b400-s0`.
 - Wall time 16.71 h; 420 iterations; 504 LLM calls.
 - The winning candidate came from operator `cross`; its prompt and response are in `solution/winning_llm_call.json`.
 - Full trace: `traces/sciel_events.jsonl.gz` (every iteration: prompt, response, score), `traces/llm_calls.jsonl.gz` (every LLM call in time order: role, prompt, response), `traces/best_lineage.json` (ancestry of the best program), `traces/summary_en.md` (narrative summary).
