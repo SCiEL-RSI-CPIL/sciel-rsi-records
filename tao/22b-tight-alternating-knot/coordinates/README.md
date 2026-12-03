@@ -60,7 +60,9 @@ those of the certificate.
 
 | File | Bytes | SHA-256 |
 | --- | --- | --- |
-| `c22b_T2_6447.txt.xz` | 117683731 | `cea50d1e26ff3c30caceb35325867b6d6e8c699c485ed2fcc18a193b9fbd9edd` |
+| `c22b_T2_6447.txt.gz` (archive copy) | 117683731 | `cea50d1e26ff3c30caceb35325867b6d6e8c699c485ed2fcc18a193b9fbd9edd` |
+| `c22b_T2_6447.txt.xz` (this folder) | 84847736 | `f4be71f0052db64ffc721ebf1f56aff6457683d8beb67652ffe20f57fdd672f8` |
+| uncompressed text of either | | `60c3cc91e490a23219894abd113f5c9f48ef828ff6932d8852684f95a76f8f96` |
 | `c22b_T2_12891.txt.gz` | 234527477 | `0bbbe8a28064b0f5d238b5431f3b0e83416de1b8a533c618b2eb26068a3336aa` |
 | `c22b_T2_6447.manifest.json` | 2616 | `1996669c4bf2f997260f7912009b8ff7b0e8514972fb0e486feaa5e7648b4008` |
 | `c22b_T2_12891.manifest.json` | 2619 | `9de746d08cf5f0bb89703345dfb9786c2f4e87cfbee1ee1eeec638d2c91ee8d2` |
