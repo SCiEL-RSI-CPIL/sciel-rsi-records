@@ -1,0 +1,17 @@
+Ratio L / 589^(3/4) of the polygon and of resamplings of the periodic cubic spline through its vertices (Rawdon polygonal thickness as radius, computed with the C routine of the SCiEL task evaluator; the polygon line agrees with verify.py).
+
+construction/SCIEL_T3120.txt (17000 vertices)
+  polygon                 n=17000   thickness 1.00085313  ratio 9.75185051
+  spline x4               n=68000   thickness 1.00089189  ratio 9.75153764
+  spline x8               n=136000  thickness 1.00089285  ratio 9.75153159
+  spline x16              n=272000  thickness 1.00089300  ratio 9.75153096
+  arc length 0.05 tau     n=23319   thickness 1.00087145  ratio 9.75170438
+  arc length 0.02 tau     n=58297   thickness 1.00089310  ratio 9.75152431
+
+T3120final.txt of A. Klotz (teorth PR #497, 4000 vertices), for comparison
+  polygon                 n=4000    thickness 0.49995537  ratio 9.88836977
+  spline x4               n=16000   thickness 0.49969761  ratio 9.89440601
+  spline x8               n=32000   thickness 0.49967823  ratio 9.89483800
+  spline x16              n=64000   thickness 0.49967467  ratio 9.89492049
+  arc length 0.05 tau     n=23647   thickness 0.49968156  ratio 9.89475813
+  arc length 0.02 tau     n=59119   thickness 0.49967492  ratio 9.89491431

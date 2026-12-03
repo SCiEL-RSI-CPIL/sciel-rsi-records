@@ -1,0 +1,16 @@
+file SCIEL_T3120.txt sha256 ddd6e2af879aa7b50f333803683c29b882f8308a3d8c762818083532786c3c21
+vertices 17000
+polygon length 1166.9274602976473
+minRad 2.0135782168748855
+dcsd 2.0017062692566356
+Rawdon thickness (radius) 1.0008531346283178
+ropelength 1165.9327626835118
+crossing number of T(31,20) 589
+ropelength / c^(3/4) 9.75185050681971
+projection crossings 691
+Alexander matches T(31,20) True
+Alexander matches T(31,21) False
+Alexander matches T(29,20) False
+Alexander matches T(31,19) False
+Alexander matches T(19,24) False
+second projection crossings 614 matches True
