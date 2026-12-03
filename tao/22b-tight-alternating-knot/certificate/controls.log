@@ -1,0 +1,32 @@
+candidate N 1611/35 tau 0.999995
+== exact closure data
+  PASS gcd(P,Q) = 1 and N = P/Q
+  PASS crossings slope 4P  4P = 6444
+  BY CONSTRUCTION radii even (cosines only) and phase odd (sines only)  (radii are cosine series and the phase a sine series by the parametrisation)
+  PASS 44/7 > 2 pi
+== body scalars
+  PASS h > R
+  PASS R - rmax >= tau  [0.9999983376477003682178599113184395324, 0.9999983376477003682178599113184395324]
+  PASS 9 rise - 2 rmax tilt > 2 tau
+  PASS both radii positive (r0 > sum |r_k|)
+  sup speed [2.109537228712498238439262433553473154, 2.109537228712498238439262433553473154] [0.3347421727685420034811200843355832814, 0.3347421727685420034811200843355832814]
+  PASS outer short arc 7/5 Va < pi tau
+  PASS inner short arc 9 Vi < pi tau
+== curvature, monotone
+  FAIL |v|^6 > tau^2 |v x a|^2 everywhere  leaves 166938
+  PASS Z' > 0 for both strands  leaves 8875
+== length
+  length per crossing <= [7.078165140790455580493129857784744481, 7.078165140790455580493129857784744481]  (16384 midpoint cells per strand on [0, 2 pi] with second-derivative remainder)
+  REJECTED as expected: tau = 999995/1000000, 4.6e-8 above the least curvature radius: the curvature check fails
+  REJECTED as expected: claim 7.0781077: bound comparison fails
+  PASS PR 347 body checked against the candidate's action: event brackets strictly ordered
+  PR 347 body checked against the candidate's action: leaves 9339 events 1088 roots {'m': 650, 'p': 130, 'a': 296, 'i': 12} crossings 1868 matrix [[1, 0], [1324, 1]] permutation [0, 1, 2, 3] 284s
+  PASS PR 347 body checked against the candidate's action: material permutation is the identity
+  PASS PR 347 body checked against the candidate's action: block action is [[1,0],[4P,1]]  [[1, 0], [1324, 1]]
+  REJECTED as expected: another valid braid body (PR 347, N = 331/6): its action is not the candidate's [[1,0],[6444,1]]
+  pair blocks {'body': 10, 'body/lower': 24, 'body/upper': 40, 'lower': 21, 'lower/upper': 60, 'upper': 55}
+  FAIL all 210 unordered piece pairs mapped to passed checks  [(('body', 'A', 'a'), ('body', 'A', 'a'), 'cover a-a'), (('body', 'B', 'a'), ('body', 'B', 'a'), 'cover a-a')]
+  REJECTED as expected: every pair check passed except cover a-a: exhaustion fails
+  REJECTED as expected: height 1% lower: cap construction rejects (acos bracket)
+CONTROLS PASS 5
+exit 0

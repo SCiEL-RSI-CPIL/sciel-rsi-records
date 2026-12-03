@@ -1,0 +1,115 @@
+{
+ "knot": "T(2,12891)",
+ "n": 2,
+ "P": 1611,
+ "Q": 35,
+ "vertices": 9135853,
+ "arc_spacing": 0.01,
+ "closed": true,
+ "note": "one closed polygon, plain text, three columns x y z, no header; vertex i is joined to i+1 and the last to the first; vertices equally spaced in arc length along each piece (spacing at most arc_spacing); units of construction.json, thickness as a tube radius",
+ "file": "c22b_T2_12891.txt.gz",
+ "sha256": "0bbbe8a28064b0f5d238b5431f3b0e83416de1b8a533c618b2eb26068a3336aa",
+ "pieces": [
+  {
+   "piece": "body A outer (c=+1, r=a) upward",
+   "first_vertex": 0,
+   "vertices": 3886594
+  },
+  {
+   "piece": "upper connector A outer",
+   "first_vertex": 3886594,
+   "vertices": 1179
+  },
+  {
+   "piece": "upper vertical A outer",
+   "first_vertex": 3887773,
+   "vertices": 211
+  },
+  {
+   "piece": "upper semicircle S2 (A outer to B inner)",
+   "first_vertex": 3887984,
+   "vertices": 1339
+  },
+  {
+   "piece": "upper vertical B inner",
+   "first_vertex": 3889323,
+   "vertices": 735
+  },
+  {
+   "piece": "upper connector B inner (reversed)",
+   "first_vertex": 3890058,
+   "vertices": 226
+  },
+  {
+   "piece": "body B inner (c=-1, r=-i) downward",
+   "first_vertex": 3890284,
+   "vertices": 674576
+  },
+  {
+   "piece": "lower connector B inner",
+   "first_vertex": 4564860,
+   "vertices": 226
+  },
+  {
+   "piece": "lower semicircle S_- (B inner to A inner)",
+   "first_vertex": 4565086,
+   "vertices": 945
+  },
+  {
+   "piece": "lower connector A inner (reversed)",
+   "first_vertex": 4566031,
+   "vertices": 226
+  },
+  {
+   "piece": "body A inner (c=+1, r=-i) upward",
+   "first_vertex": 4566257,
+   "vertices": 674576
+  },
+  {
+   "piece": "upper connector A inner",
+   "first_vertex": 5240833,
+   "vertices": 226
+  },
+  {
+   "piece": "upper vertical A inner",
+   "first_vertex": 5241059,
+   "vertices": 735
+  },
+  {
+   "piece": "upper semicircle S1 (A inner to B outer)",
+   "first_vertex": 5241794,
+   "vertices": 1339
+  },
+  {
+   "piece": "upper vertical B outer",
+   "first_vertex": 5243133,
+   "vertices": 211
+  },
+  {
+   "piece": "upper connector B outer (reversed)",
+   "first_vertex": 5243344,
+   "vertices": 1179
+  },
+  {
+   "piece": "body B outer (c=-1, r=a) downward",
+   "first_vertex": 5244523,
+   "vertices": 3886594
+  },
+  {
+   "piece": "lower connector B outer",
+   "first_vertex": 9131117,
+   "vertices": 1179
+  },
+  {
+   "piece": "lower semicircle S_+ (B outer to A outer)",
+   "first_vertex": 9132296,
+   "vertices": 2378
+  },
+  {
+   "piece": "lower connector A outer (reversed)",
+   "first_vertex": 9134674,
+   "vertices": 1179
+  }
+ ],
+ "max_join_gap": 1.6952800291261345e-13
+}

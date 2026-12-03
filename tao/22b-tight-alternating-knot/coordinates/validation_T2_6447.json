@@ -1,0 +1,31 @@
+{
+ "knot": "T(2,6447)",
+ "file": "c22b_T2_6447.txt.gz",
+ "sha256": "cea50d1e26ff3c30caceb35325867b6d6e8c699c485ed2fcc18a193b9fbd9edd",
+ "sha256_matches_manifest": true,
+ "vertices": 4574683,
+ "max_join_gap_in_generator": 8.476487394141808e-14,
+ "max_turning_at_joins_rad": 0.002522293055342426,
+ "max_turning_inside_rad": 0.009991788038549472,
+ "length_smooth": 45746.72746217622,
+ "min_curvature_radius_smooth_body": 0.9999949542847457,
+ "polygon_minrad": 1.0008091026117976,
+ "polygon_minrad_vertex": 2156370,
+ "polygon_edge_edge": 1.9999880554082416,
+ "polygon_edge_pair": [
+  1308757,
+  2512782
+ ],
+ "polygon_edge_pairs_below_2tau": 0,
+ "polygon_thickness": 0.9999940277041208,
+ "polygon_length": 45746.67190023368,
+ "polygon_max_edge": 0.009999996654499497,
+ "polygon_min_edge": 0.009952606634669792,
+ "polygon_thickness_at_least_tau": true,
+ "polygon_ropelength_per_crossing": 7.095850025519695,
+ "smooth_ropelength_per_crossing_at_tau": 7.095858840420021,
+ "diagram_vertices": 183000,
+ "diagram_crossings": 9056,
+ "determinant": 6447.00000009049,
+ "seconds": 637.5290179252625
+}

@@ -1,0 +1,93 @@
+candidate N 1611/35 tau 0.999994
+== exact closure data
+  PASS gcd(P,Q) = 1 and N = P/Q
+  PASS crossings slope 4P  4P = 6444
+  BY CONSTRUCTION radii even (cosines only) and phase odd (sines only)  (radii are cosine series and the phase a sine series by the parametrisation)
+  PASS 44/7 > 2 pi
+== body scalars
+  PASS h > R
+  PASS R - rmax >= tau  [0.9999983376477003682178599113184395324, 0.9999983376477003682178599113184395324]
+  PASS 9 rise - 2 rmax tilt > 2 tau
+  PASS both radii positive (r0 > sum |r_k|)
+  sup speed [2.109537228712498238439262433553473154, 2.109537228712498238439262433553473154] [0.3347421727685420034811200843355832814, 0.3347421727685420034811200843355832814]
+  PASS outer short arc 7/5 Va < pi tau
+  PASS inner short arc 9 Vi < pi tau
+== curvature, monotone
+  PASS |v|^6 > tau^2 |v x a|^2 everywhere  leaves 15591
+  PASS Z' > 0 for both strands  leaves 8875
+== length
+  length per crossing <= [7.078165140790455580493129857784744481, 7.078165140790455580493129857784744481]  (16384 midpoint cells per strand on [0, 2 pi] with second-derivative remainder)
+== body distance > 2 tau
+  PASS cover a-i  leaves 117484 min lb 9.447553818154195e-10 578s []
+  PASS cover a-a  leaves 6106 min lb 1.3264136013085345e-07 36s []
+== caps
+  BY CONSTRUCTION end tangents lie in the planes X = const (reversal symmetry at u = 0)  (Cap() raises unless x'(0) and y(0) are exactly 0)
+  PASS 0<c_r<1, p_a>0  c_a 1.862e-06 c_i 0.999808 p_-i 0.019617 e_-i 1
+  PASS end tangent signs decided by intervals: e p > 0 for both strands  e_a 1 e_-i 1 p_-i in [0.019617310, 0.019617310]
+  PASS X+ > tau  [1.003169167602067114989999999999991371, 1.003169167602067114989999999999991371]
+  PASS X- > 2 tau
+  PASS X- - X+ > 2 tau
+  PASS D+ > 4 tau
+  PASS D > 4 tau  [4.261959737303128587997555873925238416, 4.261959737303128587997555873925238416]
+  PASS D- > tau
+  PASS Z- > 2 tau
+  PASS Z+ > Z- + D- + 2 tau
+  PASS Y+ sqrt3/2 > 2 tau
+  PASS Y+ > |y| (upper crossing depths)  y = -0.022130
+  PASS lower clasp depths: + connector Y at heights >= Z- exceeds |Y-|  v_lo = 0.7958984375
+  PASS d_planes > 2 tau
+  PASS clearance Zstar - Z+ > 2 tau
+  PASS Q+, Q- radii >= tau
+  PASS 8 rise - rmax tilt > 2 tau (body tail)
+  PASS connectors shorter than 16  11.7810 2.2561
+  PASS 2 pi h > 2 tau (ends apart)
+  PASS cap lengths E_lower + E_upper < 150  E in [[135.0312963262417901052216824556973651, 135.0312963262417901052216824556973651], [135.0312963272217901052216824557072107, 135.0312963272217901052216824557072107]]
+== interfaces (16) and lower-cap covers (2)
+  PASS interface body c=-1 r=-1 vs connector c=-1 r=-1  leaves 39 []
+  PASS interface body c=-1 r=-1 vs connector c=-1 r=1  leaves 99 []
+  PASS interface body c=-1 r=-1 vs connector c=1 r=-1  leaves 24 []
+  PASS interface body c=-1 r=-1 vs connector c=1 r=1  leaves 24 []
+  PASS interface body c=-1 r=1 vs connector c=-1 r=-1  leaves 263 []
+  PASS interface body c=-1 r=1 vs connector c=-1 r=1  leaves 293 []
+  PASS interface body c=-1 r=1 vs connector c=1 r=-1  leaves 24 []
+  PASS interface body c=-1 r=1 vs connector c=1 r=1  leaves 71 []
+  PASS interface body c=1 r=-1 vs connector c=-1 r=-1  leaves 24 []
+  PASS interface body c=1 r=-1 vs connector c=-1 r=1  leaves 24 []
+  PASS interface body c=1 r=-1 vs connector c=1 r=-1  leaves 39 []
+  PASS interface body c=1 r=-1 vs connector c=1 r=1  leaves 99 []
+  PASS interface body c=1 r=1 vs connector c=-1 r=-1  leaves 24 []
+  PASS interface body c=1 r=1 vs connector c=-1 r=1  leaves 71 []
+  PASS interface body c=1 r=1 vs connector c=1 r=-1  leaves 263 []
+  PASS interface body c=1 r=1 vs connector c=1 r=1  leaves 293 []
+  PASS lower cap: + connector side 1 vs - semicircle  leaves 10
+  PASS lower cap: + connector side -1 vs - semicircle  leaves 10
+== braid word, control PR 347 parameters
+  PASS PR 347: event brackets strictly ordered
+  PR 347: leaves 9339 events 1088 roots {'m': 650, 'p': 130, 'a': 296, 'i': 12} crossings 1868 matrix [[1, 0], [1324, 1]] permutation [0, 1, 2, 3] 391s
+  PASS PR 347: material permutation is the identity
+  PASS PR 347: block action is [[1,0],[4P,1]]  [[1, 0], [1324, 1]]
+  PASS PR 347: events and crossings as published  events 1088 crossings 1868
+== braid word, candidate
+  PASS candidate: event brackets strictly ordered
+  candidate: leaves 80440 events 5276 roots {'m': 3152, 'p': 626, 'a': 1428, 'i': 70} crossings 9054 matrix [[1, 0], [6444, 1]] permutation [0, 1, 2, 3] 2242s
+  PASS candidate: material permutation is the identity
+  PASS candidate: block action is [[1,0],[4P,1]]  [[1, 0], [6444, 1]]
+  PASS block action of the candidate is [[1,0],[6444,1]]
+  PASS mirrored depths give the inverse action (the sign is read from the geometry)
+  PASS closure determinants 4Pn+3 for n = 1, 2, 3 from the physical word  [6447, 12891, 19335]
+== rational tangle algebra
+  PASS sigma actions: inverses and braid relation
+  PASS U (I + nJ) U^2 = [[1,0],[4Pn+3,1]] for every n
+  BY CONSTRUCTION caps close to one component (matchings 03,12 and 02,13)  (the cap matchings are fixed by the construction of PR 324)
+  PASS 4Pn+3 odd
+== piece pairs
+  pair blocks {'body': 10, 'body/lower': 24, 'body/upper': 40, 'lower': 21, 'lower/upper': 60, 'upper': 55}
+  PASS all 210 unordered piece pairs mapped to passed checks
+== bound
+  PASS c / tau < claimed bound  c/tau <= [7.078207610036115797187912985262658736, 7.078207610036115797187912985262658736]  claim 7.0782077
+  PASS below PR 347's 7.087559024
+  PASS finite n = 1, T(2,6447): (c 4Pn + E) / (tau (4Pn+3)) < 7.095858842  <= [7.095858840637907725507924396394006309, 7.095858840637907725507924396394006309]
+  PASS finite n = 2, T(2,12891): (c 4Pn + E) / (tau (4Pn+3)) < 7.087035280  <= [7.087035279238641013375882387757726209, 7.087035279238641013375882387757726209]
+elapsed 3710 checks 69 by construction 3 failed []
+RESULT PASS_CANDIDATE_UNREFEREED C22b <= 7.0782077
+exit 0
