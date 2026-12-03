@@ -1,0 +1,222 @@
+{
+ "tao": [
+  {
+   "folder": "tao/22a-tight-knot",
+   "constant": "22a",
+   "direction": "upper",
+   "ours": "9.7519",
+   "asterisk": true,
+   "previous": [
+    "9.889* (Klotz, PR 497)",
+    "9.9213 (Giroudin)"
+   ],
+   "status": "candidate, pull request pending",
+   "model": "gpt-6.2-sol",
+   "run": "tkn_s102"
+  },
+  {
+   "folder": "tao/22b-tight-alternating-knot",
+   "constant": "22b",
+   "direction": "upper",
+   "ours": "7.0782077",
+   "finite": {
+    "n=1": "7.095858842",
+    "n=2": "7.087035280"
+   },
+   "asterisk": true,
+   "previous": [
+    "7.087559024* (Pinho, PR 347)"
+   ],
+   "status": "candidate, PR 506",
+   "pull_request": "https://github.com/teorth/optimizationproblems/pull/506",
+   "certificate": "https://doi.org/10.5281/zenodo.24776614",
+   "model": "gpt-6.2-sol",
+   "run": [
+    "kra_s105",
+    "kra_s110"
+   ]
+  }
+ ],
+ "benchmarks": [
+  {
+   "folder": "benchmarks/max_min_distance_ratio_n14_d3",
+   "title": "Max/min distance ratio, 14 points in 3D",
+   "ours": "4.165783532513954",
+   "best_reported": "4.165783989",
+   "status": "matches_sota_numerically_below",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_maximum_to_minimum_distance_ratio_n_14_d_3-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/max_min_distance_ratio_n16_d2",
+   "title": "Max/min distance ratio, 16 points in 2D",
+   "ours": "12.889230419364536",
+   "best_reported": "12.889230201",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_maximum_to_minimum_distance_ratio-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/second_autocorrelation_50_steps",
+   "title": "Second autocorrelation inequality (C2 lower bound), 50-step function",
+   "ours": "0.9041110557519436",
+   "best_reported": "0.8962799441554086",
+   "status": "beats_alphaevolve_v1_same_resolution",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_second_autocorrelation_inequality_pf-ws-b100-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x2",
+   "title": "Tensor rank of <2,2,2> matrix multiplication",
+   "ours": "7",
+   "best_reported": "7",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_2-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x3",
+   "title": "Tensor rank of <2,2,3> matrix multiplication",
+   "ours": "11",
+   "best_reported": "11",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_3-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x4",
+   "title": "Tensor rank of <2,2,4> matrix multiplication",
+   "ours": "14",
+   "best_reported": "14",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_4-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x5",
+   "title": "Tensor rank of <2,2,5> matrix multiplication",
+   "ours": "18",
+   "best_reported": "18",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_5-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x6",
+   "title": "Tensor rank of <2,2,6> matrix multiplication",
+   "ours": "21",
+   "best_reported": "21",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_6-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x7",
+   "title": "Tensor rank of <2,2,7> matrix multiplication",
+   "ours": "25",
+   "best_reported": "25",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_7-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x8",
+   "title": "Tensor rank of <2,2,8> matrix multiplication",
+   "ours": "28",
+   "best_reported": "28",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_8-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x9",
+   "title": "Tensor rank of <2,2,9> matrix multiplication",
+   "ours": "32",
+   "best_reported": "32",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_9-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x10",
+   "title": "Tensor rank of <2,2,10> matrix multiplication",
+   "ours": "35",
+   "best_reported": "35",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_10-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x11",
+   "title": "Tensor rank of <2,2,11> matrix multiplication",
+   "ours": "39",
+   "best_reported": "39",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_11-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x12",
+   "title": "Tensor rank of <2,2,12> matrix multiplication",
+   "ours": "42",
+   "best_reported": "42",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_12-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x13",
+   "title": "Tensor rank of <2,2,13> matrix multiplication",
+   "ours": "46",
+   "best_reported": "46",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_13-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x14",
+   "title": "Tensor rank of <2,2,14> matrix multiplication",
+   "ours": "49",
+   "best_reported": "49",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_14-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x15",
+   "title": "Tensor rank of <2,2,15> matrix multiplication",
+   "ours": "53",
+   "best_reported": "53",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_15-b400-s0",
+   "model": "qwen3.8-27b"
+  },
+  {
+   "folder": "benchmarks/matmul_2x2x16",
+   "title": "Tensor rank of <2,2,16> matrix multiplication",
+   "ours": "56",
+   "best_reported": "56",
+   "status": "matches_sota",
+   "verified": "exact_reproduction",
+   "run": "alphaevolve_matrix_multiplication_2_2_16-b400-s0",
+   "model": "qwen3.8-27b"
+  }
+ ]
+}
