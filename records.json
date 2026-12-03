@@ -4,15 +4,17 @@
    "folder": "tao/22a-tight-knot",
    "constant": "22a",
    "direction": "upper",
-   "ours": "9.7519",
+   "ours": "9.6898",
    "asterisk": true,
    "previous": [
     "9.889* (Klotz, PR 497)",
     "9.9213 (Giroudin)"
    ],
-   "status": "candidate, pull request pending",
+   "status": "candidate, PR 529",
    "model": "gpt-6.2-sol",
-   "run": "tkn_s102"
+   "run": "own_s301",
+   "pull_request": "https://github.com/teorth/optimizationproblems/pull/529",
+   "construction": "T(28,55), built without published coordinates"
   },
   {
    "folder": "tao/22b-tight-alternating-knot",

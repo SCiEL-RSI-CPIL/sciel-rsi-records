@@ -9,7 +9,7 @@ the value, the search trace where we have one, and the sources the claim is comp
 
 | Constant | Ours | Previous | Status | Folder |
 |---|---|---|---|---|
-| 22a, tight knot constant (upper) | 9.7519* | 9.889* (Klotz, #497), 9.9213 (Giroudin) | candidate, pull request pending | [tao/22a-tight-knot](tao/22a-tight-knot/README.md) |
+| 22a, tight knot constant (upper) | 9.6898* | 9.889* (Klotz, #497), 9.9213 (Giroudin) | candidate, PR 529 | [tao/22a-tight-knot](tao/22a-tight-knot/README.md) |
 | 22b, tight alternating knot constant (upper) | 7.0782077* (limit), 7.087035280* (n = 2) | 7.087559024* (Pinho, #347) | candidate, [#506](https://github.com/teorth/optimizationproblems/pull/506) | [tao/22b-tight-alternating-knot](tao/22b-tight-alternating-knot/README.md) |
 
 An asterisk marks a candidate that no third party has verified yet, as in Tao's table.

@@ -190,8 +190,9 @@ def main(path, p, q):
     cr = crossings(v, 11)
     print("projection crossings", len(cr))
     print("Alexander matches T(%d,%d)" % (p, q), is_torus(cr, p, q))
-    for a, b in ((31, 21), (29, 20), (31, 19), (19, 24)):
-        if (a, b) != (p, q):
+    others = [(p, q + 2), (p, q - 2), (p + 1, q), (p - 1, q), (p + 1, q + 2), (31, 20), (24, 19)]
+    for a, b in others:
+        if (a, b) != (p, q) and min(a, b) > 1 and np.gcd(a, b) == 1:
             print("Alexander matches T(%d,%d)" % (a, b), is_torus(cr, a, b))
     cr2 = crossings(v, 29)
     print("second projection crossings", len(cr2), "matches", is_torus(cr2, p, q))
