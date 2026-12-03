@@ -31,7 +31,7 @@ inner connector radius 115. Exact rationals in `certificate/construction.json`.
 
 ## How it was found
 
-SCiEL (recursive self-improvement through cultural transmission) with `gpt-6.2-sol`, runs `kra_s105` (N = 1616/35)
+SCiEL (recursive self-improvement through cultural transmission) runs `kra_s105` (N = 1616/35)
 and `kra_s110` (N = 1611/35) on a task family of cosine radii and sine phase that we set up from PR #347.
 
 ## SHA-256

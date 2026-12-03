@@ -11,7 +11,6 @@
     "9.9213 (Giroudin)"
    ],
    "status": "candidate, PR 529",
-   "model": "gpt-6.2-sol",
    "run": "own_s301",
    "pull_request": "https://github.com/teorth/optimizationproblems/pull/529",
    "construction": "T(28,55), built without published coordinates"
@@ -32,7 +31,6 @@
    "status": "candidate, PR 506",
    "pull_request": "https://github.com/teorth/optimizationproblems/pull/506",
    "certificate": "https://doi.org/10.5281/zenodo.24776614",
-   "model": "gpt-6.2-sol",
    "run": [
     "kra_s105",
     "kra_s110"

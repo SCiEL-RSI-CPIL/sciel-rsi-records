@@ -29,7 +29,7 @@ Measured with `python3 verify/verify.py construction/SCIEL_T2855.txt 28 55` (Num
 
 ## Provenance
 
-Found by SCiEL (CPIL lab, MBZUAI), https://sciel-rsi-cpil.github.io/, with gpt-6.2-sol, in run own_s301 on 3 Dec 2026, in a task that supplies no published coordinates and does not admit T(31,20) or T(19,24). Definitions follow Rawdon and Ridgerunner (Ashton, Cantarella, Piatek, Rawdon). Earlier bounds: D. Niedbala Giroudin, T(24,19), 9.9213 (certified smooth curve); A. Klotz, T(31,20), 9.889* (PR #497). Self-measured and not replayed by a third party.
+Found by SCiEL (CPIL lab, MBZUAI), https://sciel-rsi-cpil.github.io/, in run own_s301 on 3 Dec 2026, in a task that supplies no published coordinates and does not admit T(31,20) or T(19,24). Definitions follow Rawdon and Ridgerunner (Ashton, Cantarella, Piatek, Rawdon). Earlier bounds: D. Niedbala Giroudin, T(24,19), 9.9213 (certified smooth curve); A. Klotz, T(31,20), 9.889* (PR #497). Self-measured and not replayed by a third party.
 
 Authors: Arina Kharlamova, Jikun Kang, Yusheng Zhao, Xue Liu, Bowei He (CPIL lab, MBZUAI).
 

@@ -4,7 +4,7 @@
 
 Check: `python3 verify.py construction.json --workers 6` (mpmath; about 62 minutes on 6 cores; 69 checks plus 3 facts listed as holding by construction), and `--controls` for the corruptions. `run.log` and `controls.log` are our runs. `PROOF.md` says what is reused from the open, unrefereed proofs of PR 324 and PR 347, what changes for this N, and what the program does not establish.
 
-Found by SCiEL (CPIL lab, MBZUAI), https://sciel-rsi-cpil.github.io/, with gpt-6.2-sol, 1-3 Dec 2026, in a family of cosine radii and sine phase that we set up from PR 347 and later extended to order 10; the search moved to N = 1616/35 and then N = 1611/35. Authors: Arina Kharlamova, Jikun Kang, Yusheng Zhao, Xue Liu, Bowei He.
+Found by SCiEL (CPIL lab, MBZUAI), https://sciel-rsi-cpil.github.io/, 1-3 Dec 2026, in a family of cosine radii and sine phase that we set up from PR 347 and later extended to order 10; the search moved to N = 1616/35 and then N = 1611/35. Authors: Arina Kharlamova, Jikun Kang, Yusheng Zhao, Xue Liu, Bowei He.
 
 Hashes:
   SHA-256 `construction.json`: `a72de83b60163f6c5d4e91512294f5a1813e59790b8a348958ffe7a68f0312c5`
