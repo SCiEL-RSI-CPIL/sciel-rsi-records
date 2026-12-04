@@ -4,7 +4,7 @@
    "folder": "tao/22a-tight-knot",
    "constant": "22a",
    "direction": "upper",
-   "ours": "9.6898",
+   "ours": "9.6803",
    "asterisk": true,
    "previous": [
     "9.889* (Klotz, PR 497)",
